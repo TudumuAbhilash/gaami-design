@@ -1,0 +1,92 @@
+.contact-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:60px;
+align-items:start;
+}
+
+.contact-info h2{
+font-size:42px;
+margin-bottom:20px;
+}
+
+.contact-info>p{
+line-height:1.8;
+color:#666;
+margin-bottom:40px;
+}
+
+.contact-card{
+display:flex;
+gap:20px;
+margin-bottom:25px;
+background:#fff;
+padding:25px;
+border-radius:14px;
+box-shadow:0 8px 20px rgba(0,0,0,.06);
+}
+
+.contact-card svg{
+font-size:22px;
+color:#C89B3C;
+margin-top:4px;
+}
+
+.contact-form{
+display:flex;
+flex-direction:column;
+gap:20px;
+}
+
+.contact-form input,
+.contact-form textarea{
+padding:16px;
+border:1px solid #ddd;
+border-radius:10px;
+font-size:16px;
+font-family:inherit;
+}
+
+.contact-form textarea{
+resize:vertical;
+}
+
+.contact-form button{
+padding:16px;
+background:#C89B3C;
+color:#fff;
+border:none;
+border-radius:10px;
+cursor:pointer;
+font-size:16px;
+font-weight:600;
+transition:.3s;
+}
+
+.contact-form button:hover{
+background:#111827;
+}
+
+.map-container{
+margin-top:80px;
+border-radius:20px;
+overflow:hidden;
+}
+
+.map-container iframe{
+width:100%;
+height:450px;
+border:0;
+}
+
+@media(max-width:992px){
+
+.contact-grid{
+grid-template-columns:1fr;
+}
+
+.contact-info h2{
+font-size:34px;
+}
+
+}

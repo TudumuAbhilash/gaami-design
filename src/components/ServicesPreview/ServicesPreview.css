@@ -1,0 +1,18 @@
+.services-preview { background: var(--color-surface); }
+.services-preview__heading { display: flex; align-items: end; justify-content: space-between; gap: 2rem; margin-bottom: clamp(2.7rem, 5vw, 4.4rem); }
+.services-preview__heading h2 { max-width: 660px; margin-bottom: 0; color: var(--color-navy); font-size: clamp(2.45rem, 4.3vw, 4.1rem); letter-spacing: -0.04em; }
+.services-preview__heading .text-link { flex: 0 0 auto; margin: 0 0 0.55rem; }
+.services-preview__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: rgb(17 24 39 / 12%); border: 1px solid rgb(17 24 39 / 12%); }
+.service-card { display: flex; min-height: 340px; flex-direction: column; padding: clamp(1.7rem, 3vw, 2.6rem); background: var(--color-surface); transition: background 240ms ease, color 240ms ease; }
+.service-card:hover { background: var(--color-navy); color: var(--color-white); }
+.service-card__top { display: flex; align-items: center; justify-content: space-between; margin-bottom: auto; color: var(--color-gold); font-size: 0.75rem; font-weight: 600; letter-spacing: 0.12em; }
+.service-card__top svg { font-size: 2rem; font-weight: 400; }
+.service-card h3 { margin: 2.4rem 0 0.85rem; color: var(--color-navy); font-size: clamp(1.65rem, 2.3vw, 2.1rem); transition: color 240ms ease; }
+.service-card:hover h3 { color: var(--color-white); }
+.service-card p { margin-bottom: 1.5rem; color: var(--color-muted); font-size: 0.88rem; line-height: 1.8; transition: color 240ms ease; }
+.service-card:hover p { color: rgb(255 255 255 / 70%); }
+.service-card__link { display: inline-flex; align-items: center; gap: 0.65rem; width: fit-content; color: var(--color-navy); font-size: 0.7rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; transition: color 240ms ease, gap 180ms ease; }
+.service-card:hover .service-card__link { color: #e0bd72; }
+.service-card__link:hover { gap: 0.9rem; }
+@media (max-width: 800px) { .services-preview__grid { grid-template-columns: 1fr; } .service-card { min-height: 280px; } }
+@media (max-width: 600px) { .services-preview__heading { align-items: start; flex-direction: column; } .services-preview__heading .text-link { margin-bottom: 0; } }

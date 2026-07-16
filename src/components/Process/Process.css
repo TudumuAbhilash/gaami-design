@@ -1,0 +1,14 @@
+.process { background: var(--color-navy); color: var(--color-white); }
+.process__intro { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(250px, 0.55fr); column-gap: 9rem; margin-bottom: clamp(3rem, 6vw, 5.5rem); }
+.process__intro .eyebrow { grid-column: 1 / -1; color: #dfbe78; }
+.process__intro h2 { max-width: 680px; margin-bottom: 0; font-size: clamp(2.5rem, 4.5vw, 4.2rem); letter-spacing: -0.04em; }
+.process__intro > p:last-child { align-self: end; margin-bottom: 0.4rem; color: rgb(255 255 255 / 68%); font-size: 0.9rem; line-height: 1.85; }
+.process__steps { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid rgb(255 255 255 / 22%); }
+.process-step { min-height: 260px; padding: 1.6rem clamp(1.1rem, 2.3vw, 2rem) 0; border-right: 1px solid rgb(255 255 255 / 22%); }
+.process-step:first-child { padding-left: 0; }
+.process-step:last-child { border-right: 0; }
+.process-step__number { display: block; margin-bottom: clamp(3.2rem, 6vw, 5.2rem); color: #dfbe78; font-size: 0.7rem; font-weight: 600; letter-spacing: 0.12em; }
+.process-step h3 { margin-bottom: 0.7rem; font-size: 1.8rem; }
+.process-step p { margin-bottom: 0; color: rgb(255 255 255 / 67%); font-size: 0.82rem; line-height: 1.8; }
+@media (max-width: 850px) { .process__intro { grid-template-columns: 1fr; gap: 1.2rem; } .process__intro > p:last-child { max-width: 510px; } .process__steps { grid-template-columns: repeat(2, 1fr); } .process-step { min-height: 230px; border-bottom: 1px solid rgb(255 255 255 / 22%); } .process-step:nth-child(odd) { padding-left: 0; } .process-step:nth-child(even) { border-right: 0; } .process-step:nth-last-child(-n + 2) { border-bottom: 0; } }
+@media (max-width: 520px) { .process__steps { grid-template-columns: 1fr; } .process-step, .process-step:first-child, .process-step:nth-child(odd) { min-height: auto; padding: 1.4rem 0 2rem; border-right: 0; border-bottom: 1px solid rgb(255 255 255 / 22%); } .process-step:last-child { border-bottom: 0; } .process-step__number { margin-bottom: 1.8rem; } }

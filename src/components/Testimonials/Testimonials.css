@@ -1,0 +1,15 @@
+.testimonials { background: #eceae5; }
+.testimonials__layout { display: grid; grid-template-columns: minmax(230px, 0.6fr) minmax(0, 1fr); align-items: end; gap: clamp(3rem, 8vw, 9rem); }
+.testimonials__intro h2 { margin-bottom: 2.2rem; color: var(--color-navy); font-size: clamp(2.5rem, 4vw, 3.8rem); letter-spacing: -0.04em; }
+.testimonials__controls { display: flex; gap: 0.65rem; }
+.testimonials__controls button { display: grid; width: 43px; height: 43px; place-items: center; border: 1px solid rgb(17 24 39 / 30%); background: transparent; color: var(--color-navy); cursor: pointer; transition: border 180ms ease, background 180ms ease, color 180ms ease; }
+.testimonials__controls button:hover { border-color: var(--color-navy); background: var(--color-navy); color: var(--color-white); }
+.testimonials__controls button.swiper-button-disabled { cursor: default; opacity: 0.38; }
+.testimonials__slider { min-width: 0; width: 100%; }
+.testimonial-card { display: flex; min-height: 320px; flex-direction: column; justify-content: center; margin: 0; padding: clamp(1.8rem, 4vw, 3.4rem); background: var(--color-white); }
+.testimonial-card__stars { display: flex; gap: 0.22rem; margin-bottom: clamp(1.8rem, 3vw, 2.8rem); color: var(--color-gold); font-size: 0.95rem; }
+.testimonial-card > p { max-width: 720px; margin-bottom: auto; color: var(--color-navy); font-family: var(--font-heading); font-size: clamp(1.5rem, 2.5vw, 2.2rem); line-height: 1.38; }
+.testimonial-card footer { display: flex; flex-direction: column; gap: 0.23rem; margin-top: 2.3rem; }
+.testimonial-card footer strong { color: var(--color-navy); font-size: 0.75rem; font-weight: 600; letter-spacing: 0.07em; text-transform: uppercase; }
+.testimonial-card footer span { color: var(--color-muted); font-size: 0.72rem; }
+@media (max-width: 760px) { .testimonials__layout { grid-template-columns: 1fr; gap: 2.5rem; } .testimonials__intro { display: flex; align-items: end; justify-content: space-between; gap: 1rem; } .testimonials__intro h2 { margin-bottom: 0; } .testimonials__intro .eyebrow { position: absolute; } .testimonials__intro h2 { padding-top: 1.7rem; } .testimonial-card { min-height: 290px; } }
